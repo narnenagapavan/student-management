@@ -1,0 +1,15 @@
+notepad .gitignore
+```
+
+Paste this content into it and save:
+```
+target/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
